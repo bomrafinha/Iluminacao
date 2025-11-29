@@ -3,6 +3,8 @@
 	"Application.h"
 	<iostream>
 
+1759550532 
+
 1757014737 /mnt/1Tera/LinguagemC/GLFW_Tie_Fighter/include/Application.h
 	<GL/glew.h>
 	<GLFW/glfw3.h>
@@ -13,6 +15,8 @@
 
 1757014811 /mnt/1Tera/LinguagemC/GLFW_Tie_Fighter/include/Mesh.h
 	<GL/glew.h>
+
+1757025610 >
 
 1760562652 source:/mnt/1Tera/LinguagemC/GLFW_Tie_Fighter/main.cpp
 	"stb_image_write.h"
@@ -51,6 +55,8 @@
 1603045934 source:/mnt/1Tera/LinguagemC/GLFW_Tie_Fighter/src/stb_image.cpp
 	"stb_image.h"
 
+1603056734 .h"
+
 1603045863 /mnt/1Tera/LinguagemC/GLFW_Tie_Fighter/include/stb_image.h
 	"stb_image.h"
 	<stdio.h>
@@ -67,6 +73,8 @@
 	<emmintrin.h>
 	<intrin.h>
 	<arm_neon.h>
+
+1603056662 h>
 
 1757015399 source:/mnt/1Tera/LinguagemC/GLFW_Tie_Fighter/src/Texture.cpp
 	"Texture.h"
@@ -94,6 +102,8 @@
 	"Object.h"
 	"Texture.h"
 
+1758304460 "
+
 1758660225 /mnt/1Tera/LinguagemC/GLFW_Tie_Fighter/include/TieFighter.h
 	"Cube.h"
 	"Sphere.h"
@@ -114,6 +124,8 @@
 	"Cylinder.h"
 	<glm/gtc/matrix_transform.hpp>
 	<cmath>
+
+1758303416 atrix_transform.hpp>
 
 1758292509 /mnt/1Tera/LinguagemC/GLFW_Tie_Fighter/include/Sphere.h
 	<glm/glm.hpp>
@@ -352,6 +364,8 @@
 	"vector_relational.hpp"
 	"integer.hpp"
 
+1708970791 pp"
+
 1708970791 c:\glm\glm\detail\_fixes.hpp
 	<cmath>
 
@@ -361,6 +375,8 @@
 	"../simd/platform.h"
 	<cstdint>
 	<type_traits>
+
+1708970791 ts>
 
 1708970791 c:\glm\glm\simd\platform.h
 	<cuda.h>
@@ -380,6 +396,8 @@
 1708970791 c:\glm\glm\fwd.hpp
 	"detail/qualifier.hpp"
 
+1708970791 alifier.hpp"
+
 1708970791 c:\glm\glm\detail\qualifier.hpp
 	"setup.hpp"
 
@@ -395,8 +413,12 @@
 	"./ext/vector_uint2.hpp"
 	"./ext/vector_uint2_sized.hpp"
 
+1708970791 tor_uint2_sized.hpp"
+
 1708970791 c:\glm\glm\ext\vector_bool2.hpp
 	"../detail/type_vec2.hpp"
+
+1708970791 /type_vec2.hpp"
 
 1708970791 c:\glm\glm\detail\type_vec2.hpp
 	"qualifier.hpp"
@@ -405,12 +427,16 @@
 	<cstddef>
 	"type_vec2.inl"
 
+1708970791 .inl"
+
 1708970791 c:\glm\glm\detail\_swizzle.hpp
 
 1708970791 c:\glm\glm\detail\_swizzle_func.hpp
 
 1708970791 c:\glm\glm\detail\type_vec2.inl
 	"./compute_vector_relational.hpp"
+
+1708970791 _vector_relational.hpp"
 
 1708970791 c:\glm\glm\detail\compute_vector_relational.hpp
 	"setup.hpp"
@@ -438,8 +464,12 @@
 	"../ext/vector_int2.hpp"
 	"../ext/scalar_int_sized.hpp"
 
+1708970791 alar_int_sized.hpp"
+
 1708970791 c:\glm\glm\ext\scalar_int_sized.hpp
 	"../detail/setup.hpp"
+
+1708970791 /setup.hpp"
 
 1708970791 c:\glm\glm\ext\vector_uint2.hpp
 	"../detail/type_vec2.hpp"
@@ -447,6 +477,8 @@
 1708970791 c:\glm\glm\ext\vector_uint2_sized.hpp
 	"../ext/vector_uint2.hpp"
 	"../ext/scalar_uint_sized.hpp"
+
+1708970791 alar_uint_sized.hpp"
 
 1708970791 c:\glm\glm\ext\scalar_uint_sized.hpp
 	"../detail/setup.hpp"
@@ -463,8 +495,12 @@
 	"./ext/vector_uint3.hpp"
 	"./ext/vector_uint3_sized.hpp"
 
+1708970791 tor_uint3_sized.hpp"
+
 1708970791 c:\glm\glm\ext\vector_bool3.hpp
 	"../detail/type_vec3.hpp"
+
+1708970791 /type_vec3.hpp"
 
 1708970791 c:\glm\glm\detail\type_vec3.hpp
 	"qualifier.hpp"
@@ -475,6 +511,8 @@
 
 1708970791 c:\glm\glm\detail\type_vec3.inl
 	"compute_vector_relational.hpp"
+
+1708970791 ector_relational.hpp"
 
 1708970791 c:\glm\glm\ext\vector_bool3_precision.hpp
 	"../detail/type_vec3.hpp"
@@ -517,8 +555,12 @@
 	"./ext/vector_uint4.hpp"
 	"./ext/vector_uint4_sized.hpp"
 
+1708970791 tor_uint4_sized.hpp"
+
 1708970791 c:\glm\glm\ext\vector_bool4.hpp
 	"../detail/type_vec4.hpp"
+
+1708970791 /type_vec4.hpp"
 
 1708970791 c:\glm\glm\detail\type_vec4.hpp
 	"qualifier.hpp"
@@ -530,6 +572,8 @@
 1708970791 c:\glm\glm\detail\type_vec4.inl
 	"compute_vector_relational.hpp"
 	"type_vec4_simd.inl"
+
+1708970791 _simd.inl"
 
 1708970791 c:\glm\glm\detail\type_vec4_simd.inl
 
@@ -569,8 +613,12 @@
 	"./ext/matrix_float2x2.hpp"
 	"./ext/matrix_float2x2_precision.hpp"
 
+1708970791 rix_float2x2_precision.hpp"
+
 1708970791 c:\glm\glm\ext\matrix_double2x2.hpp
 	"../detail/type_mat2x2.hpp"
+
+1708970791 /type_mat2x2.hpp"
 
 1708970791 c:\glm\glm\detail\type_mat2x2.hpp
 	"type_vec2.hpp"
@@ -578,8 +626,12 @@
 	<cstddef>
 	"type_mat2x2.inl"
 
+1708970791 x2.inl"
+
 1708970791 c:\glm\glm\detail\type_mat2x2.inl
 	"../matrix.hpp"
+
+1708970791 .hpp"
 
 1708970791 c:\glm\glm\matrix.hpp
 	"detail/qualifier.hpp"
@@ -598,14 +650,20 @@
 	"mat4x4.hpp"
 	"detail/func_matrix.inl"
 
+1708970791 nc_matrix.inl"
+
 1708970791 c:\glm\glm\mat2x3.hpp
 	"./ext/matrix_double2x3.hpp"
 	"./ext/matrix_double2x3_precision.hpp"
 	"./ext/matrix_float2x3.hpp"
 	"./ext/matrix_float2x3_precision.hpp"
 
+1708970791 rix_float2x3_precision.hpp"
+
 1708970791 c:\glm\glm\ext\matrix_double2x3.hpp
 	"../detail/type_mat2x3.hpp"
+
+1708970791 /type_mat2x3.hpp"
 
 1708970791 c:\glm\glm\detail\type_mat2x3.hpp
 	"type_vec2.hpp"
@@ -613,6 +671,8 @@
 	<limits>
 	<cstddef>
 	"type_mat2x3.inl"
+
+1708970791 x3.inl"
 
 1708970791 c:\glm\glm\detail\type_mat2x3.inl
 
@@ -631,8 +691,12 @@
 	"./ext/matrix_float2x4.hpp"
 	"./ext/matrix_float2x4_precision.hpp"
 
+1708970791 rix_float2x4_precision.hpp"
+
 1708970791 c:\glm\glm\ext\matrix_double2x4.hpp
 	"../detail/type_mat2x4.hpp"
+
+1708970791 /type_mat2x4.hpp"
 
 1708970791 c:\glm\glm\detail\type_mat2x4.hpp
 	"type_vec2.hpp"
@@ -640,6 +704,8 @@
 	<limits>
 	<cstddef>
 	"type_mat2x4.inl"
+
+1708970791 x4.inl"
 
 1708970791 c:\glm\glm\detail\type_mat2x4.inl
 
@@ -658,8 +724,12 @@
 	"./ext/matrix_float3x2.hpp"
 	"./ext/matrix_float3x2_precision.hpp"
 
+1708970791 rix_float3x2_precision.hpp"
+
 1708970791 c:\glm\glm\ext\matrix_double3x2.hpp
 	"../detail/type_mat3x2.hpp"
+
+1708970791 /type_mat3x2.hpp"
 
 1708970791 c:\glm\glm\detail\type_mat3x2.hpp
 	"type_vec2.hpp"
@@ -685,8 +755,12 @@
 	"./ext/matrix_float3x3.hpp"
 	"./ext/matrix_float3x3_precision.hpp"
 
+1708970791 rix_float3x3_precision.hpp"
+
 1708970791 c:\glm\glm\ext\matrix_double3x3.hpp
 	"../detail/type_mat3x3.hpp"
+
+1708970791 /type_mat3x3.hpp"
 
 1708970791 c:\glm\glm\detail\type_mat3x3.hpp
 	"type_vec3.hpp"
@@ -712,8 +786,12 @@
 	"./ext/matrix_float3x4.hpp"
 	"./ext/matrix_float3x4_precision.hpp"
 
+1708970791 rix_float3x4_precision.hpp"
+
 1708970791 c:\glm\glm\ext\matrix_double3x4.hpp
 	"../detail/type_mat3x4.hpp"
+
+1708970791 /type_mat3x4.hpp"
 
 1708970791 c:\glm\glm\detail\type_mat3x4.hpp
 	"type_vec3.hpp"
@@ -739,8 +817,12 @@
 	"./ext/matrix_float4x2.hpp"
 	"./ext/matrix_float4x2_precision.hpp"
 
+1708970791 rix_float4x2_precision.hpp"
+
 1708970791 c:\glm\glm\ext\matrix_double4x2.hpp
 	"../detail/type_mat4x2.hpp"
+
+1708970791 /type_mat4x2.hpp"
 
 1708970791 c:\glm\glm\detail\type_mat4x2.hpp
 	"type_vec2.hpp"
@@ -766,8 +848,12 @@
 	"./ext/matrix_float4x3.hpp"
 	"./ext/matrix_float4x3_precision.hpp"
 
+1708970791 rix_float4x3_precision.hpp"
+
 1708970791 c:\glm\glm\ext\matrix_double4x3.hpp
 	"../detail/type_mat4x3.hpp"
+
+1708970791 /type_mat4x3.hpp"
 
 1708970791 c:\glm\glm\detail\type_mat4x3.hpp
 	"type_vec3.hpp"
@@ -793,8 +879,12 @@
 	"./ext/matrix_float4x4.hpp"
 	"./ext/matrix_float4x4_precision.hpp"
 
+1708970791 rix_float4x4_precision.hpp"
+
 1708970791 c:\glm\glm\ext\matrix_double4x4.hpp
 	"../detail/type_mat4x4.hpp"
+
+1708970791 /type_mat4x4.hpp"
 
 1708970791 c:\glm\glm\detail\type_mat4x4.hpp
 	"type_vec4.hpp"
@@ -805,6 +895,8 @@
 1708970791 c:\glm\glm\detail\type_mat4x4.inl
 	"../matrix.hpp"
 	"type_mat4x4_simd.inl"
+
+1708970791 x4_simd.inl"
 
 1708970791 c:\glm\glm\detail\type_mat4x4_simd.inl
 
@@ -822,14 +914,20 @@
 	<limits>
 	"func_matrix_simd.inl"
 
+1708970791 ix_simd.inl"
+
 1708970791 c:\glm\glm\geometric.hpp
 	"detail/type_vec3.hpp"
 	"detail/func_geometric.inl"
+
+1708970791 nc_geometric.inl"
 
 1708970791 c:\glm\glm\detail\func_geometric.inl
 	"../exponential.hpp"
 	"../common.hpp"
 	"func_geometric_simd.inl"
+
+1708970791 etric_simd.inl"
 
 1708970791 c:\glm\glm\exponential.hpp
 	"detail/type_vec1.hpp"
@@ -838,6 +936,8 @@
 	"detail/type_vec4.hpp"
 	<cmath>
 	"detail/func_exponential.inl"
+
+1708970791 nc_exponential.inl"
 
 1708970791 c:\glm\glm\detail\type_vec1.hpp
 	"qualifier.hpp"
@@ -857,13 +957,19 @@
 	<cassert>
 	"func_exponential_simd.inl"
 
+1708970791 nential_simd.inl"
+
 1708970791 c:\glm\glm\vector_relational.hpp
 	"detail/qualifier.hpp"
 	"detail/setup.hpp"
 	"detail/func_vector_relational.inl"
 
+1708970791 nc_vector_relational.inl"
+
 1708970791 c:\glm\glm\detail\func_vector_relational.inl
 	"func_vector_relational_simd.inl"
+
+1708970791 or_relational_simd.inl"
 
 1708970791 c:\glm\glm\detail\func_vector_relational_simd.inl
 
@@ -872,13 +978,19 @@
 1708970791 c:\glm\glm\detail\func_exponential_simd.inl
 	"../simd/exponential.h"
 
+1708970791 xponential.h"
+
 1708970791 c:\glm\glm\simd\exponential.h
 	"platform.h"
+
+1708970791 h"
 
 1708970791 c:\glm\glm\common.hpp
 	"detail/qualifier.hpp"
 	"detail/_fixes.hpp"
 	"detail/func_common.inl"
+
+1708970791 nc_common.inl"
 
 1708970791 c:\glm\glm\detail\func_common.inl
 	"../vector_relational.hpp"
@@ -891,6 +1003,8 @@
 	<limits>
 	"func_common_simd.inl"
 
+1708970791 on_simd.inl"
+
 1708970791 c:\glm\glm\detail\compute_common.hpp
 	"setup.hpp"
 	<limits>
@@ -899,11 +1013,15 @@
 	"../simd/common.h"
 	<immintrin.h>
 
+1708970791 .h>
+
 1708970791 c:\glm\glm\simd\common.h
 	"platform.h"
 
 1708970791 c:\glm\glm\detail\func_geometric_simd.inl
 	"../simd/geometric.h"
+
+1708970791 eometric.h"
 
 1708970791 c:\glm\glm\simd\geometric.h
 	"common.h"
@@ -931,11 +1049,15 @@
 	"detail/qualifier.hpp"
 	"detail/func_trigonometric.inl"
 
+1708970791 nc_trigonometric.inl"
+
 1708970791 c:\glm\glm\detail\func_trigonometric.inl
 	"_vectorize.hpp"
 	<cmath>
 	<limits>
 	"func_trigonometric_simd.inl"
+
+1708970791 onometric_simd.inl"
 
 1708970791 c:\glm\glm\detail\func_trigonometric_simd.inl
 
@@ -945,10 +1067,14 @@
 	"./ext/vector_float4.hpp"
 	"detail/func_packing.inl"
 
+1708970791 nc_packing.inl"
+
 1708970791 c:\glm\glm\detail\func_packing.inl
 	"../common.hpp"
 	"type_half.hpp"
 	"func_packing_simd.inl"
+
+1708970791 ing_simd.inl"
 
 1708970791 c:\glm\glm\detail\type_half.hpp
 	"setup.hpp"
@@ -964,14 +1090,20 @@
 	"vector_relational.hpp"
 	"detail/func_integer.inl"
 
+1708970791 nc_integer.inl"
+
 1708970791 c:\glm\glm\detail\func_integer.inl
 	"_vectorize.hpp"
 	<intrin.h>
 	<limits>
 	"func_integer_simd.inl"
 
+1708970791 ger_simd.inl"
+
 1708970791 c:\glm\glm\detail\func_integer_simd.inl
 	"../simd/integer.h"
+
+1708970791 nteger.h"
 
 1708970791 c:\glm\glm\simd\integer.h
 
@@ -985,12 +1117,16 @@
 	"../ext/matrix_transform.hpp"
 	"matrix_transform.inl"
 
+1708970791 ansform.inl"
+
 1708970791 c:\glm\glm\ext\matrix_projection.hpp
 	"../gtc/constants.hpp"
 	"../geometric.hpp"
 	"../trigonometric.hpp"
 	"../matrix.hpp"
 	"matrix_projection.inl"
+
+1708970791 ojection.inl"
 
 1708970791 c:\glm\glm\gtc\constants.hpp
 	"../ext/scalar_constants.hpp"
@@ -999,6 +1135,8 @@
 1708970791 c:\glm\glm\ext\scalar_constants.hpp
 	"../detail/setup.hpp"
 	"scalar_constants.inl"
+
+1708970791 nstants.inl"
 
 1708970791 c:\glm\glm\ext\scalar_constants.inl
 	<limits>
@@ -1012,6 +1150,8 @@
 	"../geometric.hpp"
 	"../trigonometric.hpp"
 	"matrix_clip_space.inl"
+
+1708970791 ip_space.inl"
 
 1708970791 c:\glm\glm\ext\matrix_clip_space.inl
 
@@ -1047,6 +1187,8 @@
 	<cstring>
 	"type_ptr.inl"
 
+1708970791 inl"
+
 1708970791 c:\glm\glm\gtc\quaternion.hpp
 	"../gtc/constants.hpp"
 	"../gtc/matrix_transform.hpp"
@@ -1066,15 +1208,21 @@
 	"../detail/type_vec4.hpp"
 	"quaternion.inl"
 
+1708970791 n.inl"
+
 1708970791 c:\glm\glm\ext\vector_relational.hpp
 	"../detail/qualifier.hpp"
 	"vector_relational.inl"
+
+1708970791 lational.inl"
 
 1708970791 c:\glm\glm\ext\vector_relational.inl
 	"../vector_relational.hpp"
 	"../common.hpp"
 	"../detail/qualifier.hpp"
 	"../detail/type_float.hpp"
+
+1708970791 /type_float.hpp"
 
 1708970791 c:\glm\glm\detail\type_float.hpp
 	"setup.hpp"
@@ -1088,21 +1236,29 @@
 	<limits>
 	"quaternion_common.inl"
 
+1708970791 n_common.inl"
+
 1708970791 c:\glm\glm\ext\quaternion_geometric.hpp
 	"../geometric.hpp"
 	"../exponential.hpp"
 	"../ext/vector_relational.hpp"
 	"quaternion_geometric.inl"
 
+1708970791 n_geometric.inl"
+
 1708970791 c:\glm\glm\ext\quaternion_geometric.inl
 
 1708970791 c:\glm\glm\ext\quaternion_common.inl
 	"quaternion_common_simd.inl"
 
+1708970791 n_common_simd.inl"
+
 1708970791 c:\glm\glm\ext\quaternion_common_simd.inl
 
 1708970791 c:\glm\glm\ext\quaternion_float.hpp
 	"../detail/type_quat.hpp"
+
+1708970791 /type_quat.hpp"
 
 1708970791 c:\glm\glm\detail\type_quat.hpp
 	"../detail/type_mat3x3.hpp"
@@ -1118,6 +1274,8 @@
 1708970791 c:\glm\glm\ext\quaternion_relational.hpp
 	"../vector_relational.hpp"
 	"quaternion_relational.inl"
+
+1708970791 n_relational.inl"
 
 1708970791 c:\glm\glm\ext\quaternion_relational.inl
 
@@ -1148,14 +1306,20 @@
 	<limits>
 	"quaternion_trigonometric.inl"
 
+1708970791 n_trigonometric.inl"
+
 1708970791 c:\glm\glm\ext\quaternion_trigonometric.inl
 	"scalar_constants.hpp"
+
+1708970791 nstants.hpp"
 
 1708970791 c:\glm\glm\ext\quaternion_transform.hpp
 	"../common.hpp"
 	"../trigonometric.hpp"
 	"../geometric.hpp"
 	"quaternion_transform.inl"
+
+1708970791 n_transform.inl"
 
 1708970791 c:\glm\glm\ext\quaternion_transform.inl
 
@@ -1167,10 +1331,14 @@
 	<limits>
 	"quaternion_simd.inl"
 
+1708970791 n_simd.inl"
+
 1708970791 c:\glm\glm\gtc\epsilon.hpp
 	"../detail/setup.hpp"
 	"../detail/qualifier.hpp"
 	"epsilon.inl"
+
+1708970791 nl"
 
 1708970791 c:\glm\glm\gtc\epsilon.inl
 	"../vector_relational.hpp"
@@ -1190,8 +1358,12 @@
 	"../ext/vector_uint1.hpp"
 	"../ext/vector_uint1_sized.hpp"
 
+1708970791 ctor_uint1_sized.hpp"
+
 1708970791 c:\glm\glm\ext\vector_bool1.hpp
 	"../detail/type_vec1.hpp"
+
+1708970791 /type_vec1.hpp"
 
 1708970791 c:\glm\glm\ext\vector_bool1_precision.hpp
 	"../detail/type_vec1.hpp"
@@ -1417,6 +1589,233 @@
 	"Plate.h"
 
 1759550532 source:c:\users\alexa\onedrive\documentos\linguagemc\glfw_tie_fighter\src\xwingclosed.cpp
+	"XWingClosed.h"
+	"XWing.h"
+	"Sphere.h"
+	"Cylinder.h"
+	"TieWing.h"
+	"Object.h"
+	"Hexagon.h"
+	"HexagonalPrism.h"
+	"Texture.h"
+	"Plate.h"
+
+1764457858 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/main.cpp
+	<GL/glew.h>
+	<GLFW/glfw3.h>
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+	<glm/gtc/type_ptr.hpp>
+	<Shader.h>
+	<Application.h>
+	<Cube.h>
+	<TieFighter.h>
+	<Cylinder.h>
+	<TieWing.h>
+	<XWing.h>
+	<XWingClosed.h>
+	<Hexagon.h>
+	<Sphere.h>
+	<Texture.h>
+	<Skybox.h>
+	<iostream>
+	<vector>
+	<ctime>
+	<string>
+	<Plate.h>
+
+1603131490 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/Shader.h
+	<GL/glew.h>
+	<glm/glm.hpp>
+	<string>
+	<fstream>
+	<sstream>
+	<iostream>
+
+1757025536 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/Application.h
+	<GL/glew.h>
+	<GLFW/glfw3.h>
+	<string>
+
+1758673932 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/Cube.h
+	"Shader.h"
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+	<Object.h>
+
+1758303234 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/Object.h
+	<glm/glm.hpp>
+	"Shader.h"
+
+1758671024 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/TieFighter.h
+	"Cube.h"
+	"Sphere.h"
+	"Cylinder.h"
+	"Object.h"
+	"TieWing.h"
+	"Texture.h"
+	<vector>
+	<memory>
+
+1758303308 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/Sphere.h
+	<glm/glm.hpp>
+	"Shader.h"
+	"Object.h"
+	<vector>
+
+1758671718 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/Cylinder.h
+	<glm/glm.hpp>
+	"Shader.h"
+	"Object.h"
+	<vector>
+
+1758304426 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/TieWing.h
+	"Shader.h"
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+	<Object.h>
+
+1758213322 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/Texture.h
+	<GL/glew.h>
+	<string>
+
+1760988900 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/XWing.h
+	"Shader.h"
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+	<Object.h>
+	"Cube.h"
+	"Sphere.h"
+	"Cylinder.h"
+	"Object.h"
+	"TieWing.h"
+	"Texture.h"
+	<vector>
+	<memory>
+
+1759550788 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/XWingClosed.h
+	"Shader.h"
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+	<Object.h>
+	"Cube.h"
+	"Sphere.h"
+	"Cylinder.h"
+	"Object.h"
+	"TieWing.h"
+	"Texture.h"
+	<vector>
+	<memory>
+
+1758748466 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/Hexagon.h
+	<glm/glm.hpp>
+	<vector>
+	"Shader.h"
+	"Object.h"
+
+1758078134 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/Skybox.h
+	<GL/glew.h>
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+	<Shader.h>
+
+1759445106 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/Plate.h
+	"Shader.h"
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+	<Object.h>
+
+1757025554 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/Application.cpp
+	"Application.h"
+	<iostream>
+
+1764427400 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/Cube.cpp
+	"Cube.h"
+
+1764427499 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/Cylinder.cpp
+	"Cylinder.h"
+	<glm/gtc/matrix_transform.hpp>
+	<cmath>
+
+1764427546 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/Hexagon.cpp
+	"Hexagon.h"
+	<glm/gtc/matrix_transform.hpp>
+	<cmath>
+
+1758748446 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/HexagonalPrism.cpp
+	"HexagonalPrism.h"
+	<glm/gtc/matrix_transform.hpp>
+	<cmath>
+
+1758748210 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/HexagonalPrism.h
+	"Hexagon.h"
+
+1757025624 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/Mesh.cpp
+	"Mesh.h"
+
+1757025610 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/Mesh.h
+	<GL/glew.h>
+
+1764427782 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/Plate.cpp
+	"Plate.h"
+
+1758079240 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/Skybox.cpp
+	"Skybox.h"
+	<iostream>
+
+1764427433 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/Sphere.cpp
+	"Sphere.h"
+	<glm/gtc/matrix_transform.hpp>
+	<cmath>
+
+1603056734 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/stb_image.cpp
+	"stb_image.h"
+
+1603056662 /home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/include/stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1757026198 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/Texture.cpp
+	"Texture.h"
+	<stb_image.h>
+	<iostream>
+
+1758752878 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/TieFighter.cpp
+	"TieFighter.h"
+	"Sphere.h"
+	"Cylinder.h"
+	"TieWing.h"
+	"Object.h"
+	"Texture.h"
+
+1764427711 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/TieWing.cpp
+	"TieWing.h"
+
+1759454678 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/XWing.cpp
+	"XWing.h"
+	"Sphere.h"
+	"Cylinder.h"
+	"TieWing.h"
+	"Object.h"
+	"Hexagon.h"
+	"HexagonalPrism.h"
+	"Texture.h"
+	"Plate.h"
+
+1759550532 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/src/XWingClosed.cpp
 	"XWingClosed.h"
 	"XWing.h"
 	"Sphere.h"

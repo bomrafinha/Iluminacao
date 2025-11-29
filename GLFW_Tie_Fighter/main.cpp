@@ -37,9 +37,18 @@ float fov   = 45.0f;
 
 bool firstMouse = true;
 bool showXWing = false;
+bool rightMousePressed = false;
 
 // lighting
 glm::vec3 lightPos(5.0f, 5.0f, 5.0f);
+
+// Intensidades da luz (ajustáveis em tempo real com teclado)
+float ambientIntensity = 0.2f;   // Luz ambiente (base)
+float diffuseIntensity = 0.8f;   // Luz difusa (principal)
+float specularIntensity = 1.0f;  // Reflexos especulares (brilho)
+
+// Sensibilidade do mouse (ajuste este valor para controlar a velocidade da câmera)
+float mouseSensitivity = 0.05f;
 
 
 void resetCam() {
@@ -51,6 +60,14 @@ void resetCam() {
 }
 
 void mouse_callback(GLFWwindow* window, double xpos, double ypos) {
+    // Só move a câmera se o botão direito estiver pressionado
+    if (!rightMousePressed) {
+        // Atualiza a posição para evitar salto quando pressionar o botão
+        lastX = xpos;
+        lastY = ypos;
+        return;
+    }
+
     if (firstMouse) { // evitar salto inicial
         lastX = xpos;
         lastY = ypos;
@@ -62,9 +79,8 @@ void mouse_callback(GLFWwindow* window, double xpos, double ypos) {
     lastX = xpos;
     lastY = ypos;
 
-    float sensitivity = 0.1f;
-    xoffset *= sensitivity;
-    yoffset *= sensitivity;
+    xoffset *= mouseSensitivity;
+    yoffset *= mouseSensitivity;
 
     yaw   += xoffset;
     pitch += yoffset;
@@ -79,13 +95,36 @@ void mouse_callback(GLFWwindow* window, double xpos, double ypos) {
     cameraFront = glm::normalize(front);
 }
 
+void mouse_button_callback(GLFWwindow* window, int button, int action, int mods) {
+    if (button == GLFW_MOUSE_BUTTON_RIGHT) {
+        if (action == GLFW_PRESS) {
+            rightMousePressed = true;
+            firstMouse = true; // Reset para evitar salto
+        } else if (action == GLFW_RELEASE) {
+            rightMousePressed = false;
+        }
+    }
+}
+
+void scroll_callback(GLFWwindow* window, double xoffset, double yoffset) {
+    // Zoom in/out com o scroll do mouse
+    fov -= (float)yoffset * 2.0f;
+    if (fov < 1.0f)
+        fov = 1.0f;
+    if (fov > 90.0f)
+        fov = 90.0f;
+}
+
 int main() {
     // Cria janela e inicializa OpenGL
     Application app(WIDTH, HEIGHT, "GLFW Star Wars Tie Fighter");
     if (!app.init()) return -1;
 
-    glfwSetInputMode(app.getWindow(), GLFW_CURSOR, GLFW_CURSOR_DISABLED);
+    // Cursor normal para poder clicar com bot\u00e3o direito
+    glfwSetInputMode(app.getWindow(), GLFW_CURSOR, GLFW_CURSOR_NORMAL);
     glfwSetCursorPosCallback(app.getWindow(), mouse_callback);
+    glfwSetMouseButtonCallback(app.getWindow(), mouse_button_callback);
+    glfwSetScrollCallback(app.getWindow(), scroll_callback);
 
     // Carrega shaders
     Shader shader("vertex.glsl", "fragment.glsl");
@@ -203,6 +242,37 @@ int main() {
         if (glfwGetKey(app.getWindow(), GLFW_KEY_O) == GLFW_PRESS)
             lightPos.z -= lightSpeed;
 
+        // Controles de intensidade da luz
+        // Luz Ambiente (1 = diminui, 2 = aumenta)
+        if (glfwGetKey(app.getWindow(), GLFW_KEY_1) == GLFW_PRESS) {
+            ambientIntensity -= 0.01f;
+            if (ambientIntensity < 0.0f) ambientIntensity = 0.0f;
+        }
+        if (glfwGetKey(app.getWindow(), GLFW_KEY_2) == GLFW_PRESS) {
+            ambientIntensity += 0.01f;
+            if (ambientIntensity > 1.0f) ambientIntensity = 1.0f;
+        }
+        
+        // Luz Difusa (3 = diminui, 4 = aumenta)
+        if (glfwGetKey(app.getWindow(), GLFW_KEY_3) == GLFW_PRESS) {
+            diffuseIntensity -= 0.01f;
+            if (diffuseIntensity < 0.0f) diffuseIntensity = 0.0f;
+        }
+        if (glfwGetKey(app.getWindow(), GLFW_KEY_4) == GLFW_PRESS) {
+            diffuseIntensity += 0.01f;
+            if (diffuseIntensity > 2.0f) diffuseIntensity = 2.0f;
+        }
+        
+        // Luz Especular (5 = diminui, 6 = aumenta)
+        if (glfwGetKey(app.getWindow(), GLFW_KEY_5) == GLFW_PRESS) {
+            specularIntensity -= 0.01f;
+            if (specularIntensity < 0.0f) specularIntensity = 0.0f;
+        }
+        if (glfwGetKey(app.getWindow(), GLFW_KEY_6) == GLFW_PRESS) {
+            specularIntensity += 0.01f;
+            if (specularIntensity > 3.0f) specularIntensity = 3.0f;
+        }
+
         // Limpa tela e depth buffer
         glClearColor(0.4f, 0.4f, 0.4f, 1.0f);
 
@@ -215,8 +285,8 @@ int main() {
         model = glm::rotate(model, (angle * (float) glfwGetTime()) / 80, glm::vec3(0.0f, 0.3f, 0.0f));
         shader.setMat4("model", model);
 
-        // Configura view e projection
-        glm::mat4 projection = glm::perspective(glm::radians(45.0f),
+        // Configura view e projection (usa fov din\u00e2mico para zoom)
+        glm::mat4 projection = glm::perspective(glm::radians(fov),
                                          ((float) WIDTH / (float) HEIGHT),
                                         0.1f, 100.0f);
 
@@ -231,12 +301,12 @@ int main() {
         // Configura iluminação
         shader.setVec3("light.position", lightPos);
         shader.setVec3("viewPos", cameraPos);
-        
-        // Propriedades da luz
-        shader.setVec3("light.ambient", 0.2f, 0.2f, 0.2f);
-        shader.setVec3("light.diffuse", 0.8f, 0.8f, 0.8f);
-        shader.setVec3("light.specular", 1.0f, 1.0f, 1.0f);
-        
+
+        // Propriedades da luz (usando intensidades ajustáveis)
+        shader.setVec3("light.ambient", ambientIntensity, ambientIntensity, ambientIntensity);
+        shader.setVec3("light.diffuse", diffuseIntensity, diffuseIntensity, diffuseIntensity);
+        shader.setVec3("light.specular", specularIntensity, specularIntensity, specularIntensity);
+
         // Propriedades do material
         shader.setVec3("material.specular", 0.5f, 0.5f, 0.5f);
         shader.setFloat("material.shininess", 32.0f);
