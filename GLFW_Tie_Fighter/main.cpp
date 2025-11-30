@@ -48,15 +48,24 @@ float diffuseIntensity = 0.8f;   // Luz difusa (principal)
 float specularIntensity = 1.0f;  // Reflexos especulares (brilho)
 
 // Sensibilidade do mouse (ajuste este valor para controlar a velocidade da câmera)
-float mouseSensitivity = 0.05f;
+float mouseSensitivity = 0.1f;
+
 
 
 void resetCam() {
-
     cameraPos   = glm::vec3(0.0f, 0.0f,  10.0f);
     cameraFront = glm::vec3(0.0f, 0.0f, -1.0f);
     cameraUp    = glm::vec3(0.0f, 1.0f,  0.0f);
+    yaw   = -90.0f;
+    pitch = 0.0f;
+    fov   = 45.0f;
+}
 
+void resetLighting() {
+    ambientIntensity = 0.2f;
+    diffuseIntensity = 0.8f;
+    specularIntensity = 1.0f;
+    lightPos = glm::vec3(5.0f, 5.0f, 5.0f);
 }
 
 void mouse_callback(GLFWwindow* window, double xpos, double ypos) {
@@ -225,7 +234,9 @@ int main() {
             cameraPos += cameraSpeed * cameraUp;
         if (glfwGetKey(app.getWindow(), GLFW_KEY_C) == GLFW_PRESS) // desce
             cameraPos -= cameraSpeed * cameraUp;
-        if (glfwGetKey(app.getWindow(), GLFW_KEY_SPACE) == GLFW_PRESS)
+
+        // Reset da câmera
+        if (glfwGetKey(app.getWindow(), GLFW_KEY_R) == GLFW_PRESS)
             resetCam();
 
         // Controles da luz
@@ -252,7 +263,7 @@ int main() {
             ambientIntensity += 0.01f;
             if (ambientIntensity > 1.0f) ambientIntensity = 1.0f;
         }
-        
+
         // Luz Difusa (3 = diminui, 4 = aumenta)
         if (glfwGetKey(app.getWindow(), GLFW_KEY_3) == GLFW_PRESS) {
             diffuseIntensity -= 0.01f;
@@ -262,7 +273,7 @@ int main() {
             diffuseIntensity += 0.01f;
             if (diffuseIntensity > 2.0f) diffuseIntensity = 2.0f;
         }
-        
+
         // Luz Especular (5 = diminui, 6 = aumenta)
         if (glfwGetKey(app.getWindow(), GLFW_KEY_5) == GLFW_PRESS) {
             specularIntensity -= 0.01f;
@@ -272,6 +283,10 @@ int main() {
             specularIntensity += 0.01f;
             if (specularIntensity > 3.0f) specularIntensity = 3.0f;
         }
+
+        // Reset da iluminação
+        if (glfwGetKey(app.getWindow(), GLFW_KEY_T) == GLFW_PRESS)
+            resetLighting();
 
         // Limpa tela e depth buffer
         glClearColor(0.4f, 0.4f, 0.4f, 1.0f);

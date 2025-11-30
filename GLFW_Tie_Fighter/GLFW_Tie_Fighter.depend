@@ -1600,7 +1600,7 @@
 	"Texture.h"
 	"Plate.h"
 
-1764457858 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/main.cpp
+1764460285 source:/home/rafinha/Projetos/Trabalho_CG_03/GLFW_Tie_Fighter/main.cpp
 	<GL/glew.h>
 	<GLFW/glfw3.h>
 	<glm/glm.hpp>
